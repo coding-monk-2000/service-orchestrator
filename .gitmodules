@@ -1,0 +1,6 @@
+[submodule "messages-api"]
+	path = messages-api
+	url = git@github.com:coding-monk-2000/messages-api.git
+[submodule "auth-api"]
+	path = auth-api
+	url = git@github.com:coding-monk-2000/auth-api.git
